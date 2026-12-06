@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About page for a student web development portfolio.">
+  <title>My Portfolio | About</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html">My Portfolio</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">About This Project</p>
+      <h1>A portfolio built around growth and practical skills.</h1>
+      <p>This capstone brings together the core skills I have practiced during the course: HTML structure, CSS styling, responsive design, accessibility, and JavaScript.</p>
+    </section>
+
+    <section class="section two-column" aria-labelledby="skills-heading">
+      <div>
+        <p class="eyebrow">Skills</p>
+        <h2 id="skills-heading">Tools I am practicing</h2>
+        <p>The goal of this project is not only to make a page that looks good, but also to demonstrate thoughtful structure and usability.</p>
+      </div>
+      <div class="skill-list">
+        <div class="skill-item"><strong>HTML</strong><span>Semantic structure and accessible content</span></div>
+        <div class="skill-item"><strong>CSS</strong><span>Responsive layouts, spacing, typography, and visual hierarchy</span></div>
+        <div class="skill-item"><strong>JavaScript</strong><span>Interactive navigation and theme controls</span></div>
+        <div class="skill-item"><strong>GitHub Pages</strong><span>Publishing a project as a live website</span></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="process-heading">
+      <p class="eyebrow">Process</p>
+      <h2 id="process-heading">How I approached the capstone</h2>
+      <div class="process-grid">
+        <article class="card"><span class="step">1</span><h3>Plan</h3><p>Organize the page structure and decide what information visitors need first.</p></article>
+        <article class="card"><span class="step">2</span><h3>Build</h3><p>Write semantic HTML, create a consistent CSS system, and add JavaScript interactions.</p></article>
+        <article class="card"><span class="step">3</span><h3>Test</h3><p>Check the pages on different screen sizes and review accessibility with WAVE.</p></article>
+      </div>
+    </section>
+
+    <section class="contact-panel" aria-labelledby="contact-heading">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-heading">Let’s connect.</h2>
+      <p>For the final portfolio, this section can be updated with a professional email address, LinkedIn profile, or additional project links.</p>
+      <a class="button primary" href="mailto:student@example.com">Email Me</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 My Portfolio. Built for the Capstone Workshop.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

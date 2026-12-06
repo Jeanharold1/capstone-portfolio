@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive personal portfolio website showcasing projects, skills, and contact information.">
+  <title>My Portfolio | Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html">My Portfolio</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Capstone Portfolio</p>
+        <h1>Building useful, accessible web experiences.</h1>
+        <p class="hero-text">Welcome to my portfolio. This project demonstrates responsive design, semantic HTML, CSS styling, and JavaScript interaction.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="about.html">Explore My Work</a>
+          <button class="button secondary" id="themeButton" type="button">Toggle Theme</button>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Portfolio summary">
+        <span class="card-number">01</span>
+        <h2>Web Design & Development</h2>
+        <p>Focused on clean layouts, readable content, mobile-first thinking, and practical user experiences.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="projects-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Featured Projects</p>
+        <h2 id="projects-heading">What I am learning</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>Responsive Layouts</h3>
+          <p>I create pages that adapt to desktop, tablet, and mobile screens using flexible layouts and media queries.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible Content</h3>
+          <p>I use semantic HTML, clear headings, descriptive links, and keyboard-friendly controls to support accessibility.</p>
+        </article>
+        <article class="card">
+          <h3>Interactive Design</h3>
+          <p>I use JavaScript to add useful interactions that make websites easier and more engaging to use.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div>
+        <p class="eyebrow">Next Step</p>
+        <h2>See the story behind the projects.</h2>
+      </div>
+      <a class="button primary" href="about.html">About Me</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 My Portfolio. Built for the Capstone Workshop.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
