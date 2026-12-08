@@ -1,3 +1,4 @@
+ @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap');
 
 /* General website styles */
 * {
@@ -178,5 +179,35 @@ footer {
 
     .project-card, form, .skills {
         padding: 15px;
+    }
+}
+
+
+/* Google Font pairing */
+body, button, input, textarea {
+    font-family: 'Open Sans', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+/* Responsive tablet layout */
+@media (min-width: 601px) and (max-width: 900px) {
+    main {
+        padding: 25px;
+    }
+
+    .hero {
+        padding: 45px 20px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    nav {
+        gap: 18px;
     }
 }

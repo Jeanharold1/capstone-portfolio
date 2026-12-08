@@ -1,7 +1,8 @@
 
 // Feature 1: Show and hide project details
-const detailsButton = document.getElementById("details-button");
-const projectDetails = document.getElementById("project-details");
+const detailsButton = document.querySelector("#details-button");
+const projectDetails = document.querySelector("#project-details");
+
 
 if (detailsButton && projectDetails) {
     detailsButton.addEventListener("click", function () {

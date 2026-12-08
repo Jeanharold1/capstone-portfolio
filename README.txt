@@ -1,19 +1,58 @@
-CAPSTONE DRAFT
+CAPSTONE PROJECT - PERSONAL PORTFOLIO
+Author: Harold Jean Laurent
+Course: Web Development
 
-Files:
-- index.html
-- about.html
-- styles.css
-- script.js
+PROJECT OVERVIEW
+This website showcases my technical skills, course
+projects, career goals, and growth in web development.
 
-To publish with GitHub Pages:
-1. Create a new GitHub repository.
-2. Upload all four files to the repository root.
-3. Open Settings > Pages.
-4. Under Build and deployment, choose "Deploy from a branch".
-5. Select the main branch and / (root), then Save.
-6. Wait for GitHub Pages to publish your site.
-7. Test the live URL on desktop and mobile.
-8. Run a WAVE check and fix any reported errors before submission.
+LIVE WEBSITE
+https://jeanharold1.github.io/capstone-portfolio/
 
-Note: Replace the example email address in about.html with your real school/professional email before publishing.
+FILE STRUCTURE
+- index.html: Home page
+- projects.html: Course projects
+- about.html: About and Contact page
+- css/style.css: Website styling
+- js/script.js: JavaScript interactions
+
+VISUAL DESIGN
+The website uses a consistent navy blue and white
+color palette. Montserrat is used for headings
+and Open Sans is used for body text.
+
+GESTALT DESIGN PRINCIPLES
+
+1. Similarity:
+Project cards use consistent colors, borders,
+and spacing to create visual unity.
+
+2. Proximity:
+Related headings, descriptions, and skills are
+grouped together to make information easier to read.
+
+RESPONSIVE DESIGN
+The website uses two media queries to adjust
+the layout for mobile and tablet screens.
+
+ACCESSIBILITY
+- Semantic HTML and logical heading hierarchy.
+- Accessible navigation with ARIA attributes.
+- Visible keyboard focus indicators.
+- Clearly labeled contact form fields.
+- Consistent text and background colors.
+
+All three pages received a WAVE AIM score of
+10 out of 10, with zero detected errors,
+zero contrast errors, and zero alerts before
+the final font and layout updates.
+
+JAVASCRIPT FEATURES
+1. Show More and Show Less project details.
+2. Contact form validation with user feedback.
+
+The contact form demonstrates validation
+and does not send actual emails.
+
+DEPLOYMENT
+The website is published using GitHub Pages.
